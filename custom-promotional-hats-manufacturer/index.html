@@ -224,6 +224,7 @@
     ]
   }
   </script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 
 <body>
@@ -474,6 +475,7 @@
             <label>WhatsApp / phone<input type="text" name="whatsapp" autocomplete="tel" maxlength="100"></label>
             <label class="full">Project details *<textarea name="message" placeholder="Hat style, colors and quantity split, logo method, packing needs, target budget or reference link." maxlength="4000" required></textarea></label>
             <p class="fineprint">By submitting, you agree that Naco Hats may contact you about this sourcing request. Artwork can be emailed after we reply.</p>
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAEje-TIpg5UfwXRi" data-appearance="interaction-only" data-theme="auto" data-size="compact" style="grid-column:1 / -1;min-width:0"></div>
             <button class="btn btn-primary" type="submit">Request Pricing</button>
           </form>
         </div>
